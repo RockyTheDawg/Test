@@ -1,7 +1,9 @@
 # FIVE — Demo Experience
 
-FIVE is a fictional, static, website-app based. **Everything is a demo.** It does not create accounts, contact other people, send real notifications, book venues, or integrate with a server.
+FIVE is a fictional, static web app. **Everything is a demo.** It does not create real accounts, contact people, send notifications, book venues, or connect to a server.
 
-This DEMO is for testing use ONLY! 
+This demo is for testing only.
 
-After the five-question quiz, the demo shows the selected answers, match scores, and shared responses. The five questions provide 1,152 possible answer combinations. Use the **Chat** tab to see randomized fictional conversations, including an expired chat and U.S. and Australia–Canada time-zone examples. These examples are not saved or sent.
+Enter any suitable-for-work demo name and passphrase, with at least four words in each. The name is saved on your device and appears in the chat examples. You can also change your name and each fictional chat participant’s name in the **Chat** tab. The passphrase is checked for length but is not saved. You must sign in again after refreshing or reopening the site.
+
+After you finish the five-question quiz, the app shows your answers and fictional match scores. The quiz has 1,152 possible answer combinations. The **Chat** tab then unlocks four randomized fictional conversations, including an expired chat and examples across U.S. and Australia–Canada time zones. These previews are not saved or sent.
